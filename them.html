@@ -1,0 +1,1819 @@
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+  }
+  .all{
+    width: 100%;
+    position: relative;
+  }
+  .main-3{
+        width: 100%;
+        position: absolute;
+        top: 0px;
+       max-width: calc(100% - 40px);
+       margin: 0 auto;
+       margin-top: 10px;
+       margin-left: 30px; 
+       margin-right: 20px;
+    }
+    .inner-3{
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .navbar ul{
+        display: flex;
+        gap: 20px;
+        list-style: none;
+    }
+    .navbar ul a{
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+       line-height: 37px;
+       letter-spacing: 1.874px;
+       font-weight: 300;
+    }
+    .logo{
+        color: white;
+    }
+    .logo h2{
+      font-size: 38px;
+        line-height: 48px;
+        letter-spacing: 7.39px;
+        font-weight: 300;
+    }
+    .icon{
+        display: flex;
+        gap: 35px;
+        color: white;
+        font-size: 22px;
+    }
+    .yellow{
+      color: #F3C348;
+    }
+  .main-1{
+    width: 100%;
+  }
+  .inner-1{
+    width: 100%;
+    position: relative; 
+    padding: 10px;
+  }
+  .text-1{
+    background-image: url(100.jpg);
+    width: 100%;
+    height: 600px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+    align-content: end;
+    color: black;
+  }
+  .text-1 h1{
+    width: 49%;
+    padding: 12px;
+    font-size: 25px;
+    color: white;
+    padding: 10px;
+    font-size: 60px;
+   line-height: 60px;
+   letter-spacing: 1.024px;
+   font-weight: 900;
+   position: absolute;
+   top: 207px;
+   left: 40px;
+  }
+  .button-1{
+  position: absolute;
+  bottom: 171px;
+  left: 48px;
+  }
+  .button-1 a{
+    background-color: red;
+    background-color: #92a692;
+  color: white;
+  padding: 13px 52px;
+  text-decoration: none;
+  }
+  .main-2{
+    width: 100%;
+  }
+  .inner-2{
+    width: 100%;
+    padding: 10px;
+  }
+  .all-boxes-1{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+  }
+  .box-1{
+    width: 50%;
+  }
+  .image-1{
+    width: 100%;
+    overflow: hidden;
+  }
+  .image-1 img{
+    width: 100%;
+  }
+  .image-1 img:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+    cursor: pointer;
+  }
+  .text-2{
+    text-align: center;
+    margin-top: 10px;
+  }
+  .text-2 h5{
+    font-size: 14px;
+line-height: 23px;
+letter-spacing: 0.718px;
+font-weight: 100;
+  }
+  *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+  }
+  .rahmanx-slider-wrapper {
+    width:100%;
+    height: 500px;
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    padding:20px;
+    background: #fdfdfd;
+    position: relative;
+    max-width: 1300px;
+    margin: 0 auto;
+
+  }
+  .rahmanx-slider-wrapper h2{
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .rahmanx-slide-item {
+    text-align: center;
+    padding: 20px 0px;
+  }
+
+  .rahmanx-image-box img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+  }
+
+  .rahmanx-info-box h3{
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    padding-bottom: 3px;
+    padding-top: 10px;
+  }
+
+  .rahmanx-info-box p{
+    font-size: 13px;
+    font-weight: 400;
+    color: black;
+  }
+
+  /* Custom arrows */
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 30px;
+    height: 30px;
+    top: 162px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: 14px;
+    color: #000;
+  }
+
+  .swiper-button-next:hover,
+  .swiper-button-prev:hover {
+    background: gray;
+  }
+
+  .swiper-button-next:hover:after,
+  .swiper-button-prev:hover:after {
+    color: #fff;
+  }
+
+  /* Dots */
+  .swiper-pagination-bullet {
+    background: #bbb;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: #ff6600;
+  }
+  .box{
+    width: 15%;
+  }
+  .image{
+    width: 100%;
+  }
+  .image img{
+    width: 100%;
+    position: absolute;
+    height: 271px;
+    object-fit: cover;
+    top: 3.2%;
+    left: 0px;
+    opacity: 1;
+    cursor: pointer;
+  }
+  .box:hover{
+    opacity: 0;
+    transition: 0.3s;
+  }
+  .main-4{
+    width: 100%;
+    position: relative;
+  }
+  .inner-4{
+    width: 100%;
+    padding: 10px;
+  }
+  .all-boxes-4{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+  }
+  .image-4{
+    width: 100%;
+    overflow: hidden;
+  }
+  .image-4 img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  .image-4 img:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+    cursor: pointer;
+  }
+.box-4{
+  width: 45%;
+  position: relative;  
+  overflow: visible;
+}
+
+.data-4{
+  position: absolute;   
+  left: 20px;    
+  bottom: 74px; 
+  width: calc(100% - 40px);
+  padding: 18px;
+  color: black;
+  z-index: 5;
+  transition: all .22s ease;
+}
+
+/* typography */
+.data-4 h2{
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.1;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+.main-5{
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+  .inner-5{
+    width: 100%;
+  }
+  .data-5{
+    background-image: url(515.jpg);
+    width: 100%;
+    height: 550px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+    align-content: end;
+    color: white;
+    position: relative;
+  }
+  .data-5 p{
+    width: 43%;
+  position: absolute;
+  top: 166px;
+  left: 62px;
+  font-size: 16px;
+  }
+  .data-5 h1{
+    position: absolute;
+  top: 76px;
+  left: 66px;
+  font-size: 44px;
+  }
+   .data-5 h5{
+    position: absolute;
+  top: 235px;
+  left: 60px;
+  font-size: 14px;
+line-height: 16px;
+letter-spacing: 0.252px;
+font-weight: 500;
+   }
+   .data-5 h4{
+    position: absolute;
+    position: absolute;
+  top: 295px;
+  left: 60px;
+  font-size: 14px;
+line-height: 30px;
+letter-spacing: 0.338px;
+font-weight: 500
+   }
+   .data-5 h6{
+    position: absolute;
+    position: absolute;
+  top: 265px;
+  left: 60px;
+  font-size: 14px;
+line-height: 0px;
+letter-spacing: 0.280px;
+font-weight: 500;
+   }
+  .button-5{
+    padding: 10px;
+  }
+  .button-5 a{
+    text-decoration: none;
+    background-color: white;
+color: black;
+padding: 10px 36px;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: -0.088px;
+font-weight: 100;
+font-style: italic;
+position:absolute;
+bottom: 141px;
+  left: 84px;
+  }
+  .main-6{
+    width: 100%;
+  }
+  .inner-6{
+    width: 100%;
+  }
+  .all-boxes-6{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+  }
+  .box-6{
+    width: 50%;
+  }
+  .image-6{
+    width: 100%;
+  }
+  .image-6 img{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+  }
+  .box-7{
+    width: 25%;
+     margin-top: 100px;
+  }
+  .image-7{
+    width: 100%;
+    position: relative;
+  }
+  .image-7 img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+  }
+  .box-8{
+    width: 25%;
+    margin-top: 100px;
+  }
+  .image-8{
+    width: 100%;
+    position: relative;
+  }
+  .image-8 img{
+    width: 100%;
+     height: 350px;
+    object-fit: cover;
+  }
+  .button-6{
+    padding: 10px;
+  }
+  .button-6 a{
+    text-decoration: none;
+    padding: 15px 48px;
+background-color: black;
+color: white;
+font-size: 16px;
+line-height: 1.2;
+letter-spacing: 0.037em;
+font-weight: 100;
+position: absolute;
+top: 8px;
+left: 35px;
+  }
+  .main-10{
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+  .inner-10{
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .all-boxes-10{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+  }
+  .box-10{
+    width: 33%;
+  }
+  .image-10{
+    width: 100%;
+    overflow: hidden;
+  }
+  .image-10 img{
+    width: 100%;
+  }
+  .image-10 img:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+    cursor: pointer;
+  }
+  .data-10{
+    padding: 10px;
+  }
+  .data-10 h6{
+    color: gray;
+    font-size: 12px;
+    line-height: 36px;
+  }
+  .data-10 h3{
+    line-height: 15px;
+  }
+  .data-10 p{
+    line-height: 25px;
+  }
+  .main-11{
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+
+  .all-boxes-11{
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+  }
+
+  .box-11{
+    width: 50%;
+  }
+  .image-11 img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  .data-11 h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .data-11 h3{
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  .data-11 p{
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    color: #444;
+  }
+
+  .data-11 h5{
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .boxes{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .boxes a{
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 8px 14px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: .3s;
+  }
+  .boxes a:hover{
+    color: white;
+    background-color: black;
+    cursor: pointer;
+  }
+  .button-11 a,
+  .button-12 a{
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 17px 0;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+  }
+  .main-13{
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .map-13{
+    position: relative;
+  }
+  .data-13{
+    width: 18%;
+    font-family: Arial;
+    color: #ad6be4;
+    padding: 25px 10px;
+    background: #9ff59fd4;
+    position: absolute;
+    top: 25%;
+    right: 7%;
+  }
+  .data-13 h2{
+    font-size: 18px;
+    padding-bottom: 10px;
+  }
+  .data-13 p{
+    font-size: 14px;
+    padding-bottom: 15px;
+  }
+  .data-13 a{
+    text-decoration: none;
+    padding: 10px;
+    border: 1px solid #6d8863;
+    background: #6d8863;
+    color: lightyellow;
+    border-radius: 3px;
+
+
+  }
+  @media only screen and (max-width: 480px){
+
+  .data-13{
+    position: static;
+    width: 100%;
+    margin-top: -10px;
+    background: #9ff59f;
+    padding: 20px 15px;
+    text-align: center;
+  }
+
+  iframe{
+    height: 320px !important;
+  }
+
+  .data-13 h2{
+    font-size: 18px;
+  }
+
+  .data-13 p{
+    font-size: 13px;
+    padding-bottom: 10px;
+  }
+
+  .data-13 a{
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 767px){
+
+  .data-13{
+    width: 40%;
+    top: 20%;
+    right: 5%;
+    padding: 18px 10px;
+  }
+
+  .data-13 h2{
+    font-size: 16px;
+  }
+
+  .data-13 p{
+    font-size: 12px;
+  }
+
+  iframe{
+    height: 450px !important;
+  }
+}
+
+ @media only screen and (max-width: 480px){
+
+  .all-boxes-11{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .box-11{
+    width: 100%;
+  }
+
+  .image-11 img{
+    height: 300px;
+  }
+
+  .data-11 h2{
+    font-size: 22px;
+  }
+
+  .data-11 h3{
+    font-size: 18px;
+  }
+  .data-11{
+    padding: 10px;
+  }
+  .data-11 p{
+    font-size: 13px;
+  }
+
+  .boxes{
+    gap: 8px;
+  }
+
+  .boxes a{
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .button-11 a,
+  .button-12 a{
+    padding: 14px 0;
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 767px){
+
+  .all-boxes-11{
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .box-11{
+    width: 100%;
+  }
+
+  .image-11 img{
+    height: 380px;
+  }
+  
+  .data-11{
+    padding: 10px;
+  }
+  .data-11 h2{
+    font-size: 26px;
+  }
+
+  .data-11 h3{
+    font-size: 20px;
+  }
+
+  .boxes a{
+    padding: 7px 13px;
+    font-size: 13px;
+  }
+}
+ 
+  @media only screen and (max-width: 480px){
+    .inner-10{
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .all-boxes-10{
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .box-10{
+    width: 100%;
+  }
+  .image-10{
+    width: 100%;
+    overflow: hidden;
+  }
+  .image-10 img{
+    width: 100%;
+  }
+  .image-10 img:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+    cursor: pointer;
+  }
+  .data-10 h6{
+    color: gray;
+    font-size: 12px;
+    line-height: 35px;
+  }
+  .data-10 h3{
+    line-height: 15px;
+  }
+  .data-10 p{
+    line-height: 25px;
+  } 
+  } 
+  @media only screen and (max-width: 767px){
+    .inner-10{
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .all-boxes-10{
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .box-10{
+    width: 100%;
+  }
+  .image-10{
+    width: 100%;
+    overflow: hidden;
+  }
+  .image-10 img{
+    width: 100%;
+  }
+  .image-10 img:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+    cursor: pointer;
+  }
+  .data-10 h6{
+    color: gray;
+    font-size: 12px;
+    line-height: 35px;
+  }
+  .data-10 h3{
+    line-height: 15px;
+  }
+  .data-10 p{
+    line-height: 25px;
+  } 
+  }
+@media (max-width: 1020px){
+
+  .all-boxes-6{
+    gap: 10px;
+  }
+
+  .box-6{
+    width: 50%;
+  }
+
+  .box-7, .box-8{
+    width: 25%;
+    margin-top: 80px;
+  }
+
+  .image-6 img{
+    height: 450px;
+  }
+
+  .image-7 img, .image-8 img{
+    height: 300px;
+  }
+
+  .button-6 a{
+    padding: 12px 40px;
+    font-size: 14px;
+    top: 10px;
+    left: 25px;
+  }
+}
+
+
+/* =====================================
+   767px — Tablets / iPad Portrait
+===================================== */
+@media (max-width: 767px){
+
+  .all-boxes-6{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .box-6{
+    width: 100%;
+  }
+
+  .box-7, .box-8{
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .image-6 img{
+    height: 400px;
+  }
+
+  .image-7 img, .image-8 img{
+    height: 300px;
+  }
+
+  .button-6 a{
+    top: 15px;
+    left: 100px;
+    padding: 12px 35px;
+    font-size: 15px;
+  }
+}
+
+
+/* =====================================
+   480px — Mobile Screens
+===================================== */
+@media (max-width: 480px){
+
+  .image-6 img{
+    height: 260px;
+  }
+
+  .image-7 img, .image-8 img{
+    height: 220px;
+  }
+
+  .button-6 a{
+    top: 12px;
+    left: 100px;
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1020px){
+  .data-5{
+    height: 500px;
+  }
+
+  .data-5 h1{
+    left: 40px;
+    top: 70px;
+    font-size: 38px;
+  }
+
+  .data-5 p{
+    width: 55%;
+    left: 40px;
+    top: 150px;
+    font-size: 15px;
+  }
+
+  .data-5 h5,
+  .data-5 h4,
+  .data-5 h6{
+    left: 40px;
+    font-size: 14px;
+  }
+
+  .data-5 h5{ top: 235px; }
+  .data-5 h6{ top: 270px; }
+  .data-5 h4{ top: 305px; }
+
+  .button-5 a{
+    bottom: 100px;
+    left: 40px;
+    padding: 10px 30px;
+    font-size: 18px;
+  }
+}
+
+/* ============================
+   767px — Tablets / iPad Portrait
+   ============================ */
+@media (max-width: 767px){
+  .data-5{
+    height: 480px;
+  }
+
+  .data-5 h1{
+    left: 30px;
+    top: 55px;
+    font-size: 32px;
+  }
+
+  .data-5 p{
+    width: 70%;
+    left: 30px;
+    top: 125px;
+    font-size: 14px;
+  }
+
+  .data-5 h5,
+  .data-5 h4,
+  .data-5 h6{
+    left: 30px;
+    font-size: 13px;
+    line-height: 26px;
+  }
+
+  .data-5 h5{ top: 220px; }
+  .data-5 h6{ top: 250px; }
+  .data-5 h4{ top: 280px; }
+
+  .button-5 a{
+    bottom: 80px;
+    left: 30px;
+    padding: 9px 26px;
+    font-size: 17px;
+  }
+}
+
+/* ============================
+   480px — Mobile Phones
+   ============================ */
+@media (max-width: 480px){
+  .data-5{
+    height: 520px;
+  }
+
+  .data-5 h1{
+    left: 20px;
+    top: 40px;
+    font-size: 28px;
+  }
+
+  .data-5 p{
+    width: 85%;
+    left: 20px;
+    top: 110px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .data-5 h5,
+  .data-5 h6,
+  .data-5 h4{
+    left: 20px;
+    font-size: 13px;
+  }
+
+  .data-5 h5{ top: 210px; }
+  .data-5 h6{ top: 240px; }
+  .data-5 h4{ top: 270px; }
+
+  .button-5 a{
+    bottom: 60px;
+    left: 20px;
+    padding: 8px 22px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1020px){
+  .all-boxes-4{
+    gap: 18px;
+    justify-content: center;
+  }
+  .box-4{
+    width: 48%;
+  }
+  .image-4 img{
+    height: 240px;
+  }
+  .data-4{
+    left: 16px;
+    bottom: 20px;
+    padding: 16px;
+    width: calc(100% - 32px);
+  }
+  .data-4 h2{ font-size: 18px; }
+}
+@media (max-width: 767px){
+  .all-boxes-4{
+    flex-direction: column;
+    gap: 22px;
+    align-items: center;
+  }
+  .box-4{
+    width: 92%;
+  }
+  .image-4 img{
+    height: 220px;
+  }
+  .data-4{
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 18px;
+    width: 86%;
+    padding: 14px;
+    text-align: center;
+  }
+  .data-4 h2{ font-size: 18px; }
+}
+@media (max-width: 480px){
+  .all-boxes-4{
+    gap: 18px;
+  }
+  .box-4{
+    width: 100%;
+  }
+  .data-4{
+    position: relative; 
+    transform: none;
+    left: auto;
+    bottom: auto;
+    width: calc(100% - 24px);
+    margin: -60px auto 0;     
+    padding: 12px;
+    text-align: center;
+  }
+
+  .image-4 img{
+    height: 200px;
+    display: block;
+  }
+
+  .data-4 h2{
+    font-size: 16px;
+    line-height: 1.18;
+    margin: 0;
+  }
+}
+
+@media (max-width: 767px){
+    .inner-3{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .navbar ul{
+        gap: 10px;
+    }
+    .navbar ul a{
+        font-size: 15px;
+    }
+    .icon{
+        gap: 20px;
+        font-size: 19px;
+    }
+    .logo h2{
+        font-size: 28px;
+    }
+}
+@media (max-width: 480px){
+    .inner-3{
+        padding: 10px;
+        gap: 15px;
+    }
+    .navbar ul a{
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+    .logo h2{
+        font-size: 22px;
+        letter-spacing: 5px;
+    }
+    .icon{
+        gap: 12px;
+        font-size: 17px;
+    }
+}
+
+  @media only screen and (max-width: 1024px) {
+  .swiper-button-next{
+    right: 10px;
+    top: 36%;
+  }
+  .swiper-button-prev{
+     left: 10px;
+    top: 36%;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .swiper-button-next{
+    right: 10px;
+    top: 36%;
+  }
+  .swiper-button-prev{
+     left: 10px;
+    top: 36%;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .swiper-button-next{
+    right: 10px;
+    top: 36%;
+  }
+  .swiper-button-prev{
+     left: 10px;
+    top: 36%;
+  }
+}
+@media (max-width:1020px){
+  .all-boxes-1{
+    gap: 20px;
+  }
+  .box-1{
+    width: 48%;
+  }
+  .image-1 img{
+    width: 100%;
+  }
+  .text-2 h1{
+    font-size: 26px;
+    line-height: 30px;
+  }
+  .text-2 h5{
+    font-size: 14px;
+  }
+}
+@media (max-width:767px){
+  .all-boxes-1{
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .box-1{
+    width: 80%;
+  }
+  .image-1 img{
+    width: 100%;
+  }
+  .text-2 h1{
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+  }
+  .text-2 h5{
+    font-size: 13px;
+    text-align: center;
+  }
+}
+@media (max-width:480px){
+  .all-boxes-1{
+    flex-direction: column;
+    gap: 25px;
+  }
+  .box-1{
+    width: 95%;
+  }
+  .image-1 img{
+    width: 100%;
+  }
+  .text-2 h1{
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+  }
+  .text-2 h5{
+    font-size: 12px;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 1020px){
+  .text-1{
+    height: 520px;
+  }
+
+  .text-1 h1{
+    width: 60%;
+    font-size: 50px;
+    line-height: 55px;
+    top: 180px;
+    left: 35px;
+  }
+
+  .button-1{
+    bottom: 140px;
+    left: 35px;
+  }
+}
+@media only screen and (max-width: 767px){
+  .text-1{
+    height: 450px;
+  }
+
+  .text-1 h1{
+    width: 70%;
+    font-size: 40px;
+    line-height: 45px;
+    top: 150px;
+    left: 25px;
+  }
+
+  .button-1{
+    bottom: 110px;
+    left: 25px;
+  }
+
+  .button-1 a{
+    padding: 10px 35px;
+  }
+}
+@media only screen and (max-width: 480px){
+  .text-1{
+    height: 360px;
+  }
+
+  .text-1 h1{
+    width: 90%;
+    font-size: 26px;
+    line-height: 30px;
+    top: 120px;
+    left: 15px;
+  }
+
+  .button-1{
+    bottom: 70px;
+    left: 15px;
+  }
+
+  .button-1 a{
+    padding: 8px 28px;
+    font-size: 14px;
+  }
+}
+
+</style>
+<div class="all">
+<div class="main-1">
+  <div class="inner-1">
+    <div class="text-1">
+      <h1>Complete 100% plant-powered goodness</h1>
+      <div class="button-1">
+        <a href="#">Shop now</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="main-3">
+    <div class="inner-3">
+
+        <div class="navbar"> 
+            <ul>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">ThemeFeature</a></li>
+            </ul>
+        </div>
+        <div class="logo">
+            <h2>FLOW</h2>
+        </div>
+        <div class="icon">
+            <ion-icon name="search-outline"></ion-icon>
+            <ion-icon name="person-outline"></ion-icon>
+            <div class="yellow"><ion-icon name="flame-outline"></ion-icon></div>
+            <ion-icon name="cart-outline"></ion-icon>
+        </div>
+    </div>
+</div>
+
+</div>
+<div class="main-2">
+  <div class="inner-2">
+    <div class="all-boxes-1">
+      <div class="box-1">
+        <div class="image-1">
+          <img src="102.png">
+        </div>
+          <div class="text-2">
+            <h5>Bright.Light.Fruity</h5>
+            <h1>Super Detox Smoothies</h1>
+          </div>
+      </div>
+      <div class="box-1">
+        <div class="image-1">
+          <img src="101.png">
+        </div>
+           <div class="text-2">
+            <h5>Cleaning.Refreshing.Flavourful</h5>
+            <h1>Energy Boothing Smoothies</h1>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="rahmanx-slider-wrapper">
+  <div class="swiper rahmanx-slider-track">
+    <div class="swiper-wrapper">
+      <!-- Slide 1 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="200.jpg">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="201.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="202.jpg">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="203.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="204.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="206.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="205.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="208.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="207.webp">
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="210.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="209.webp">
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="212.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="211.webp">
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="213.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="214.webp">
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper('.rahmanx-slider-track', {
+     slidesPerView: 4,              // slidesToShow
+    slidesPerGroup: 1,             // slidesToScroll
+    loop: true,                    // infinite
+     spaceBetween: 20, 
+    navigation: {                  // arrows
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {                  // dots
+      el: '.swiper-pagination',
+      clickable: true,
+      enabled: false // dots: false
+    },
+    autoplay: false,               // autoplay: false
+     breakpoints: {
+    0: {              
+      slidesPerView: 1
+    },
+    480: {            
+      slidesPerView: 2
+    },
+    768: {            
+      slidesPerView: 3
+    },
+    1024: {          
+      slidesPerView: 4
+    }
+  }
+});
+</script>
+<div class="main-4">
+  <div class="inner-4">
+    <div class="all-boxes-4">
+      <div class="box-4">
+        <div class="image-4">
+          <img src="500.png">
+        </div>
+        <div class="data-4">
+        <h2>Up to 15% off Detox Smoothies</h2>
+      </div>
+      </div>
+      <div class="box-4">
+        <div class="image-4">
+          <img src="501.png">
+        </div>
+        <div class="data-4">
+        <h2>Up to 30% Energy Boosting Smoothies</h2>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="rahmanx-slider-wrapper">
+   <h2>Best selling smoothies</h2>
+  <div class="swiper rahmanx-slider-track">
+    <div class="swiper-wrapper">
+      <!-- Slide 1 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="504.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="503.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="506.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="505.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="508.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="507.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="510.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="509.webp">
+        </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="512.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="511.webp">
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide rahmanx-slide-item">
+        <div class="rahmanx-image-box">
+          <img src="514.webp">
+        </div>
+        <div class="rahmanx-info-box">
+          <h3>Beet beery</h3>
+          <p>From$2.99</p>
+          <span style="color: #F3C348; font-size: 22px;">★★★★★</span>
+        </div>
+        <div class="box">
+          <div class="image">
+          <img src="513.webp">
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper('.rahmanx-slider-track', {
+     slidesPerView: 4,              // slidesToShow
+    slidesPerGroup: 1,             // slidesToScroll
+    loop: true,                    // infinite
+     spaceBetween: 20, 
+    navigation: {                  // arrows
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {                  // dots
+      el: '.swiper-pagination',
+      clickable: true,
+      enabled: false // dots: false
+    },
+    autoplay: false,               // autoplay: false
+     breakpoints: {
+    0: {              
+      slidesPerView: 1
+    },
+    480: {            
+      slidesPerView: 2
+    },
+    768: {            
+      slidesPerView: 3
+    },
+    1024: {          
+      slidesPerView: 4
+    }
+  }
+});
+</script>
+<div class="main-5">
+  <div class="inner-5">
+    <div class="data-5">
+      <h1>Get to know us</h1>
+      <p>Meet the team, discover what goes into our award winning smoothies, hear our origin story (Promise it's a good one!) and have your burning questions answered, such as...</p>
+      <h5><ion-icon name="heart-outline"></ion-icon> Whats so special about our suppliers?</h5>
+      <h4> <ion-icon name="file-tray-stacked-outline"></ion-icon>How do we make delivery carbon neutral?</h4>
+      <h6> <ion-icon name="earth-outline"></ion-icon>Where are our smoothies made?</h6>
+      <div class="button-5">
+        <a href="#">Read more</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="main-6">
+  <div class="inner-6">
+    <div class="all-boxes-6">
+      <div class="box-6">
+        <div class="image-6">
+          <img src="510.webp">
+        </div>
+      </div>
+      <div class="box-7">
+        <div class="image-7">
+          <img src="513.webp">
+          <div class="button-6">
+          <a href="#">Best for pre workout</a>
+        </div>
+        </div>
+      </div>
+      <div class="box-8">
+        <div class="image-8">
+          <img src="509.webp">
+          <div class="button-6">
+          <a href="#">Best for pre workout</a>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="main-10">
+  <div class="inner-10">
+    <div class="all-boxes-10">
+      <div class="box-10">
+        <div class="image-10">
+          <img src="517.webp">
+        </div>
+        <div class="data-10">
+          <h6>April 15, 2025</h6>
+          <h3>Post Workout Recovery:The power of smmothies</h3>
+          <p>After a strenuous workout, it's crucial to nourish your body with the right nutrients for optimal recovery. Smoothies can be...</p>
+        </div>
+      </div>
+      <div class="box-10">
+        <div class="image-10">
+          <img src="518.webp">
+        </div>
+        <div class="data-10">
+          <h6>April 15, 2025</h6>
+          <h3>Post Mango & Coconut Island Cooler</h3>
+          <p>Flavour Base: Mango & Coconut Category: Energy Boosting Ingredients: 1 Mango & Coconut smoothie ½ cup orange juice ¼ cup...</p>
+        </div>
+      </div>
+      <div class="box-10">
+        <div class="image-10">
+          <img src="519.webp">
+        </div>
+        <div class="data-10">
+          <h6>April 15, 2025</h6>
+          <h3>Kid-Friendly Smoothies Even Picky Eaters Will Love</h3>
+          <p>Getting kids to eat fruit and veggies can be tough. Smoothies are a great way to sneak in goodness while...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="main-11">
+  <div class="all-boxes-11">
+    <div class="box-11">
+      <div class="image-11">
+        <img src="5_queenstown-big-front.webp">
+      </div>
+    </div>
+    <div class="box-11">
+      <div class="data-11">
+        <h2>Mango & Coconut</h2>
+        <h3>$5.99</h3>
+        <p>Tax included. Shipping calculated at checkout.</p>
+        <h5>Size</h5>
+        <div class="boxes">
+          <a href="#">500ML</a>
+          <a href="#">350ML</a>
+          <a href="#">250ML</a>
+        </div>
+        <div class="button-11">
+          <a href="#">ADD TO CART</a>
+        </div>
+        <div class="button-12">
+          <a href="#">BUY IT NOW</a>
+        </div>
+        <p>
+          This tropical smoothie is a refreshing and healthy treat, combining the sweetness of mango
+          with the creaminess of coconut. Mango is a great source of vitamin C and other antioxidants,
+          while coconut is rich in healthy fats and fiber. Together, they make a delicious and nutritious
+          smoothie that's perfect for a hot summer day.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="main-13">
+  <div class="map-13">
+    <div style="width: 100%"><iframe width="100%" height="600" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=Budhla%20Sant%20Multan%20PUNJAB+(Map)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.mapsdirections.info/fr/calculer-la-population-sur-une-carte">Carte démographique</a></iframe></div>
+  </div>
+    <div class="data-13">
+      <h2>Local Pick up Available</h2>
+      <p>Ottawa,151 o'Connor Street<br>Mon-Fri 8:00am- 6:00pm<br>Sat- Sun 9:00am - 5:00pm</p>
+      <a href="#">Get Direction</a>
+    </div>
+  
+</div>
